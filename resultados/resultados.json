@@ -1,0 +1,377 @@
+{
+  "base": {
+    "linhas": 13290380,
+    "atletas": 36412,
+    "registros_com_corrida": 4677389
+  },
+  "funil_por_prova": {
+    "BOSTON": {
+      "atletas_com_a_prova_no_perfil": 4365,
+      "registro_compativel_no_dia": 4261
+    },
+    "LONDON": {
+      "atletas_com_a_prova_no_perfil": 2404,
+      "registro_compativel_no_dia": 2326
+    },
+    "BERLIN": {
+      "atletas_com_a_prova_no_perfil": 4545,
+      "registro_compativel_no_dia": 4393
+    },
+    "CHICAGO": {
+      "atletas_com_a_prova_no_perfil": 1253,
+      "registro_compativel_no_dia": 960
+    },
+    "NEW YORK": {
+      "atletas_com_a_prova_no_perfil": 2751,
+      "registro_compativel_no_dia": 2621
+    }
+  },
+  "amostras": {
+    "maratonas_identificadas": 14561,
+    "apos_criterio_historico": 11854,
+    "atletas_unicos": 11448,
+    "por_prova": {
+      "BOSTON": 3796,
+      "BERLIN": 3483,
+      "NEW YORK": 2049,
+      "LONDON": 1761,
+      "CHICAGO": 765
+    },
+    "genero": {
+      "M": 8622,
+      "F": 3232
+    },
+    "faixa_etaria": {
+      "35 - 54": 6978,
+      "18 - 34": 3951,
+      "55 +": 925
+    }
+  },
+  "descritiva": {
+    "tempo_min": {
+      "mean": 226.04,
+      "std": 44.79,
+      "min": 131.0,
+      "50%": 220.0,
+      "max": 420.0
+    },
+    "majors_anteriores": {
+      "mean": 0.19,
+      "std": 0.51,
+      "min": 0.0,
+      "50%": 0.0,
+      "max": 6.0
+    },
+    "vol_sem_medio": {
+      "mean": 52.43,
+      "std": 23.02,
+      "min": 10.88,
+      "50%": 47.01,
+      "max": 183.04
+    },
+    "vol_sem_max": {
+      "mean": 83.1,
+      "std": 28.42,
+      "min": 22.09,
+      "50%": 78.21,
+      "max": 558.01
+    },
+    "vol_sem_dp": {
+      "mean": 20.03,
+      "std": 7.29,
+      "min": 4.07,
+      "50%": 18.71,
+      "max": 182.91
+    },
+    "vol_4_semanas_finais": {
+      "mean": 47.98,
+      "std": 21.82,
+      "min": 0.0,
+      "50%": 44.45,
+      "max": 192.5
+    },
+    "razao_polimento": {
+      "mean": 0.73,
+      "std": 0.27,
+      "min": 0.0,
+      "50%": 0.71,
+      "max": 3.37
+    },
+    "treinos_por_semana": {
+      "mean": 3.91,
+      "std": 1.26,
+      "min": 2.0,
+      "50%": 3.67,
+      "max": 7.0
+    },
+    "semanas_sem_treino": {
+      "mean": 0.31,
+      "std": 0.78,
+      "min": 0.0,
+      "50%": 0.0,
+      "max": 8.0
+    },
+    "ritmo_medio": {
+      "mean": 5.45,
+      "std": 0.82,
+      "min": 3.47,
+      "50%": 5.31,
+      "max": 14.16
+    },
+    "ritmo_treinos_longos": {
+      "mean": 5.5,
+      "std": 1.02,
+      "min": 2.94,
+      "50%": 5.34,
+      "max": 21.63
+    },
+    "ritmo_mais_rapido_10km": {
+      "mean": 4.7,
+      "std": 0.76,
+      "min": 1.8,
+      "50%": 4.6,
+      "max": 9.44
+    },
+    "maior_treino_km": {
+      "mean": 34.74,
+      "std": 9.17,
+      "min": 10.14,
+      "50%": 33.32,
+      "max": 178.62
+    },
+    "treinos_30km_ou_mais": {
+      "mean": 2.43,
+      "std": 2.25,
+      "min": 0.0,
+      "50%": 2.0,
+      "max": 40.0
+    }
+  },
+  "correlacao_com_tempo": {
+    "vol_sem_max": -0.623,
+    "vol_4_semanas_finais": -0.621,
+    "vol_sem_medio": -0.618,
+    "treinos_por_semana": -0.505,
+    "treinos_30km_ou_mais": -0.407,
+    "vol_sem_dp": -0.405,
+    "maior_treino_km": -0.306,
+    "majors_anteriores": -0.144,
+    "razao_polimento": -0.091,
+    "semanas_sem_treino": 0.13,
+    "ritmo_medio": 0.8,
+    "ritmo_treinos_longos": 0.806,
+    "ritmo_mais_rapido_10km": 0.838
+  },
+  "divisao": {
+    "treino": 9481,
+    "teste": 2373,
+    "atletas_treino": 9158,
+    "atletas_teste": 2290
+  },
+  "resultados_teste": {
+    "Baseline (média)": {
+      "MAE": 34.975,
+      "RMSE": 44.862,
+      "MAPE": 15.63,
+      "R2": -0.0
+    },
+    "Baseline (Riegel)": {
+      "MAE": 20.378,
+      "RMSE": 30.294,
+      "MAPE": 8.258,
+      "R2": 0.544
+    },
+    "Regressão Linear": {
+      "MAE": 15.709,
+      "RMSE": 22.27,
+      "MAPE": 6.763,
+      "R2": 0.753
+    },
+    "Random Forest": {
+      "MAE": 14.649,
+      "RMSE": 20.884,
+      "MAPE": 6.271,
+      "R2": 0.783
+    },
+    "XGBoost": {
+      "MAE": 14.722,
+      "RMSE": 20.918,
+      "MAPE": 6.29,
+      "R2": 0.783
+    },
+    "MLP": {
+      "MAE": 14.984,
+      "RMSE": 21.034,
+      "MAPE": 6.442,
+      "R2": 0.78
+    }
+  },
+  "validacao_cruzada": {
+    "Regressão Linear": {
+      "MAE_medio": 15.53,
+      "MAE_dp": 0.31,
+      "R2_medio": 0.759,
+      "R2_dp": 0.008
+    },
+    "Random Forest": {
+      "MAE_medio": 14.502,
+      "MAE_dp": 0.39,
+      "R2_medio": 0.791,
+      "R2_dp": 0.01
+    },
+    "XGBoost": {
+      "MAE_medio": 14.393,
+      "MAE_dp": 0.372,
+      "R2_medio": 0.792,
+      "R2_dp": 0.01
+    },
+    "MLP": {
+      "MAE_medio": 14.544,
+      "MAE_dp": 0.359,
+      "R2_medio": 0.787,
+      "R2_dp": 0.011
+    }
+  },
+  "hiperparametros": {
+    "Regressão Linear": {},
+    "Random Forest": {
+      "max_depth": 16,
+      "max_features": 0.5,
+      "min_samples_leaf": 6,
+      "n_estimators": 585
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.6028265220878869,
+      "learning_rate": 0.010715314115595202,
+      "max_depth": 5,
+      "min_child_weight": 11,
+      "n_estimators": 710,
+      "reg_lambda": 0.19010245319870356,
+      "subsample": 0.7168578594140873
+    },
+    "MLP": {
+      "activation": "relu",
+      "alpha": 8.386394780402559e-05,
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "learning_rate_init": 0.0007591104805282694
+    }
+  },
+  "tempo_treino_s": {
+    "Regressão Linear": 3.4,
+    "Random Forest": 195.9,
+    "XGBoost": 54.1,
+    "MLP": 455.3
+  },
+  "melhor_modelo": "Random Forest",
+  "wilcoxon_vs_melhor": {
+    "Baseline (média)": {
+      "estatistica": 371526.0,
+      "p_valor": 7.977969667051769e-212
+    },
+    "Baseline (Riegel)": {
+      "estatistica": 896307.0,
+      "p_valor": 4.1106908360090865e-53
+    },
+    "Regressão Linear": {
+      "estatistica": 1205296.0,
+      "p_valor": 1.1738817897792453e-09
+    },
+    "XGBoost": {
+      "estatistica": 1391956.0,
+      "p_valor": 0.6227981384584756
+    },
+    "MLP": {
+      "estatistica": 1317085.0,
+      "p_valor": 0.006241007762711802
+    }
+  },
+  "erro_tolerancia": {
+    "Baseline (média)": {
+      "<= 5 min": 9.6,
+      "<= 10 min": 18.9,
+      "<= 15 min": 28.2
+    },
+    "Baseline (Riegel)": {
+      "<= 5 min": 21.7,
+      "<= 10 min": 40.0,
+      "<= 15 min": 53.8
+    },
+    "Regressão Linear": {
+      "<= 5 min": 22.0,
+      "<= 10 min": 42.9,
+      "<= 15 min": 61.0
+    },
+    "Random Forest": {
+      "<= 5 min": 24.3,
+      "<= 10 min": 47.1,
+      "<= 15 min": 64.2
+    },
+    "XGBoost": {
+      "<= 5 min": 24.5,
+      "<= 10 min": 46.8,
+      "<= 15 min": 64.1
+    },
+    "MLP": {
+      "<= 5 min": 23.3,
+      "<= 10 min": 45.5,
+      "<= 15 min": 62.2
+    }
+  },
+  "mae_por_faixa_melhor": {
+    "< 3h00": {
+      "count": 370,
+      "mean": 10.72
+    },
+    "3h00-3h30": {
+      "count": 580,
+      "mean": 11.12
+    },
+    "3h30-4h00": {
+      "count": 669,
+      "mean": 12.51
+    },
+    "4h00-4h30": {
+      "count": 387,
+      "mean": 16.45
+    },
+    "4h30-5h00": {
+      "count": 217,
+      "mean": 20.13
+    },
+    "> 5h00": {
+      "count": 150,
+      "mean": 34.94
+    }
+  },
+  "shap_modelo": "Random Forest",
+  "shap_importancia": {
+    "ritmo_mais_rapido_10km": 15.864,
+    "ritmo_treinos_longos": 9.769,
+    "vol_4_semanas_finais": 4.998,
+    "ritmo_medio": 4.372,
+    "vol_sem_max": 2.271,
+    "razao_polimento": 1.251,
+    "vol_sem_medio": 1.204,
+    "vol_sem_dp": 0.576,
+    "maior_treino_km": 0.354,
+    "treinos_por_semana": 0.25,
+    "treinos_30km_ou_mais": 0.235,
+    "faixa_etaria_55 +": 0.133,
+    "genero_M": 0.105,
+    "faixa_etaria_35 - 54": 0.052,
+    "semanas_sem_treino": 0.034,
+    "majors_anteriores": 0.026
+  },
+  "tempo_total_s": 1036.9,
+  "versoes": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "shap": "0.54.1",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1",
+    "python": "3.13.5"
+  }
+}

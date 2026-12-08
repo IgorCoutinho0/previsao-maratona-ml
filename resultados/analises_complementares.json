@@ -1,0 +1,32 @@
+{
+  "medianas_distancia_dia_prova": {
+    "BOSTON": {
+      "mediana_km": 42.51,
+      "n": 4352
+    },
+    "LONDON": {
+      "mediana_km": 42.84,
+      "n": 2395
+    },
+    "BERLIN": {
+      "mediana_km": 42.74,
+      "n": 4542
+    },
+    "CHICAGO": {
+      "mediana_km": 43.85,
+      "n": 1244
+    },
+    "NEW YORK": {
+      "mediana_km": 42.75,
+      "n": 2741
+    }
+  },
+  "riegel_vies_teste": {
+    "n_teste": 2373,
+    "MAE": 20.378,
+    "erro_medio_com_sinal": -17.02,
+    "erro_mediano_com_sinal": -12.02,
+    "pct_subestimou": 77.3,
+    "pct_superestimou": 22.7
+  }
+}

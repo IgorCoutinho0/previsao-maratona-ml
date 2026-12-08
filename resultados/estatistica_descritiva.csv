@@ -1,0 +1,15 @@
+,mean,std,min,50%,max
+tempo_min,226.04,44.79,131.0,220.0,420.0
+majors_anteriores,0.19,0.51,0.0,0.0,6.0
+vol_sem_medio,52.43,23.02,10.88,47.01,183.04
+vol_sem_max,83.1,28.42,22.09,78.21,558.01
+vol_sem_dp,20.03,7.29,4.07,18.71,182.91
+vol_4_semanas_finais,47.98,21.82,0.0,44.45,192.5
+razao_polimento,0.73,0.27,0.0,0.71,3.37
+treinos_por_semana,3.91,1.26,2.0,3.67,7.0
+semanas_sem_treino,0.31,0.78,0.0,0.0,8.0
+ritmo_medio,5.45,0.82,3.47,5.31,14.16
+ritmo_treinos_longos,5.5,1.02,2.94,5.34,21.63
+ritmo_mais_rapido_10km,4.7,0.76,1.8,4.6,9.44
+maior_treino_km,34.74,9.17,10.14,33.32,178.62
+treinos_30km_ou_mais,2.43,2.25,0.0,2.0,40.0
